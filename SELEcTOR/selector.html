@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title> difference between selectors</title>
+  <style>
+    
+    div p {
+      color: red; 
+    }
+   
+    
+    div > p {
+      color: blue; 
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <p>will be blue </p>
+    
+    <section>
+      <p>will be red </p>
+    </section>
+    <p>will be blue</p>
+    <main><p>will be red </p></main>
+  </div>
+</body>
+</html>
